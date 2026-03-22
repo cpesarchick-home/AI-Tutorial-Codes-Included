@@ -8,7 +8,35 @@
 
 # AI-Tutorials/Implementations and Notebooks
 
-### Index 
+## Where is the Code?
+
+Each tutorial in this repository has a **[Codes]** link next to it that points directly to the code file. Click it to open the notebook or script in GitHub.
+
+**To run the code locally:**
+1. Clone this repository: `git clone https://github.com/Marktechpost/AI-Tutorial-Codes-Included.git`
+2. Navigate to the folder for your topic (e.g., `AI Agents Codes/`, `Agentic AI Codes/`, `RAG/`, etc.)
+3. Open the `.ipynb` file in Jupyter Notebook/Lab, or run the `.py` script directly
+
+**Folder structure at a glance:**
+
+| Folder | Contents |
+|--------|----------|
+| `AI Agents Codes/` | Agent implementation notebooks & scripts |
+| `Agentic AI Codes/` | Agentic AI system tutorials |
+| `Agentic AI Memory/` | Memory-augmented agent examples |
+| `Agentic Workflows/` | Workflow orchestration tutorials |
+| `RAG/` | Retrieval-Augmented Generation examples |
+| `MCP Codes/` | Model Context Protocol guides |
+| `Computer Vision/` | Vision AI tutorials |
+| `Security/` | AI security tutorials |
+| `LLM Projects/` | General LLM project notebooks |
+| `Data Science/` | ML & data science notebooks |
+
+> **Tip:** Each `[Codes]` link in the index below takes you directly to the file. Each `[Tutorial]` link opens the full written guide on Marktechpost.
+
+---
+
+### Index
 
 * [Agentic AI and Agents](https://github.com/Marktechpost/AI-Notebooks?tab=readme-ov-file#agentic-ai-and-agents)
 * [ML & Data Science](https://github.com/Marktechpost/AI-Tutorial-Codes-Included/blob/main/README.md#machine-learning--data-science)
